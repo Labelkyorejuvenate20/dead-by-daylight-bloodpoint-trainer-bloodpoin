@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://labelkyorejuvenate20.github.io/dead-by-daylight-bloodpoint-trainer-bloodpoin/sitemap.xml
